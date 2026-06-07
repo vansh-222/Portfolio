@@ -12,18 +12,18 @@ const About = () => {
   const skillsRef = useRef<HTMLDivElement>(null);
 
   const skills = [
-    { icon: Globe, name: 'HTML5/CSS3', level: 95 },
-    { icon: Code, name: 'JavaScript', level: 90 },
-    { icon: Code, name: 'React/Redux', level: 95 },
-    { icon: Lightning, name: 'Tailwind CSS', level: 91 },
-    { icon: Cube, name: 'Bootstrap', level: 91 },
-    { icon: Rocket, name: 'Next.js', level: 85 },
-    { icon: Heart, name: 'UI/UX Design', level: 87 },
-    { icon: Terminal, name: 'Node.js/Express.js', level: 87 },
-    { icon: Database, name: 'MongoDB', level: 87 },
-    { icon: Database, name: 'PostgreSQL', level: 87 },
-    { icon: GitBranch, name: 'Git', level: 89 },
-    { icon: Cube, name: 'GitHub', level: 83 },
+    { icon: Globe, name: 'HTML5/CSS3', level: 96 },
+    { icon: Code, name: 'JavaScript', level: 91 },
+    { icon: Code, name: 'React', level: 89 },
+    { icon: Lightning, name: 'Tailwind CSS', level: 90 },
+    { icon: Cube, name: 'Bootstrap', level: 90 },
+    { icon: Rocket, name: 'Next.js', level: 87 },
+    { icon: Heart, name: 'UI/UX Design', level: 85 },
+    { icon: Terminal, name: 'Node.js/Express.js', level: 89 },
+    { icon: Database, name: 'MongoDB', level: 88 },
+    { icon: Database, name: 'React Native', level: 81 },
+    { icon: GitBranch, name: 'Git', level: 87 },
+    { icon: Cube, name: 'GitHub', level: 85 },
   ];
 
   useEffect(() => {
@@ -101,26 +101,23 @@ const About = () => {
             </div>
 
             <p className="text-lg text-muted-foreground leading-relaxed">
-              I’m a Full-Stack Developer with 1 year of hands-on experience building fast, scalable, and responsive web applications using React.js, Node.js, Express, MongoDB, and PostgreSQL/MySQL. I specialize in creating secure RESTful APIs, implementing modern frontend interfaces, and managing full deployment pipelines using tools like Docker and Git.
+              My expertise spans frontend development, UI/UX design, wireframing, prototyping, and creating visually appealing user interfaces that prioritize both functionality and user experience. I have worked on a variety of projects, including portfolio websites, educational platforms, investment company websites, resume builders, and AI-powered applications.
             </p>
 
             <p className="text-lg text-muted-foreground leading-relaxed">
-              My skill set spans both frontend and backend development, with a strong focus on clean code, smooth user experiences, and animation-driven UI using libraries like Framer Motion. I'm passionate about solving real-world problems with practical, efficient, and user-centered solutions.
+              Beyond development and design, I am passionate about entrepreneurship, product innovation, and leveraging technology to solve real-world problems. I continuously explore emerging technologies, AI tools, and modern web development practices to build impactful digital experiences.
             </p>
 
             <div className="flex flex-wrap gap-4 pt-4">
               <div className="glass px-4 py-2 rounded-lg">
-                <span className="text-primary-glow font-medium">1</span>
+                <span className="text-primary-glow font-medium">1.5</span>
                 <span className="text-muted-foreground ml-1">Years Experience</span>
               </div>
               <div className="glass px-4 py-2 rounded-lg">
-                <span className="text-secondary-glow font-medium">3+</span>
+                <span className="text-secondary-glow font-medium">7+</span>
                 <span className="text-muted-foreground ml-1">Projects Completed</span>
               </div>
-              <div className="glass px-4 py-2 rounded-lg">
-                <span className="text-accent-glow font-medium">100%</span>
-                <span className="text-muted-foreground ml-1">Client Satisfaction</span>
-              </div>
+              
             </div>
           </div>
         </div>

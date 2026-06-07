@@ -2,6 +2,7 @@ import { useEffect, useRef } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { ArrowUpRight, GithubLogo, Globe } from 'phosphor-react';
+import { monthsToQuarters } from 'date-fns';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -13,31 +14,31 @@ const Projects = () => {
   const projects = [
     {
       id: 1,
-      title: "Bike-time – Immersive Experience",
-      description: "Developed an interactive biking experience website featuring dynamic animations, route exploration, performance stats, and a sleek responsive interface for riders and enthusiasts.",
+      title: "DealFinder – Autonomous E-Commerce Engine",
+      description: "A full-stack Deal Aggregator designed not just to display data, but to manage its entire lifecycle autonomously.",
       image: "/Images/project-1.jpg",
-      tech: ["React", "Node.js", "Framer Motion", "Express.js", "PostgreSQL", "Tailwind CSS", "Docker"],
-      liveUrl: "",
-      githubUrl: ""
+      tech: ["React", "Node.js", "Framer Motion", "Express.js", "MongoDB", "Tailwind CSS"],
+      liveUrl: "https://dealfinderpro.vercel.app/",
+      githubUrl: "https://github.com/vansh-222/DealFinder.ai"
     },
 
     {
       id: 2,
       title: "3D Portfolio Website – Interactive & Animated",
-      description: "A visually engaging portfolio website featuring real-time 3D elements with Spline, fluid animations using GSAP, and a responsive UI built with React and Tailwind CSS.",
+      description: "A visually engaging portfolio website featuring real-time 3D elements, fluid animations, and a responsive UI built with React and Tailwind CSS.",
       image: "/Images/project-2.jpg",
-      tech: ["React", "Spline", "GSAP", "Tailwind CSS", "Vercel"],
-      liveUrl: "",
-      githubUrl: ""
+      tech: ["React", "Next.js", "MongoDB", "Tailwind CSS", "Vercel"],
+      liveUrl: "https://resume-ai-88.vercel.app/",
+      githubUrl: "https://github.com/vansh-222/Resume-Builder"
     },
     {
       id: 3,
-      title: "3D Website Landing Page",
-      description: "A modern 3D landing page built with Spline, HTML, and CSS, featuring smooth animations, interactive visuals, and a responsive, elegant layout for an engaging and immersive user experience across all devices.",
+      title: "ExamPrep AI",
+      description: "a web app that converts your uploaded PDF (notes, syllabus, book chapters) into a full, structured revision workspace.",
       image: "/Images/project-3.jpg",
-      tech: ["HTML", "CSS", "Spline"],
-      liveUrl: "",
-      githubUrl: ""
+      tech: [ "React", "Express.js", "Rag", "Multer", "MongoDB", "Tailwind CSS", ],
+      liveUrl: "https://exam-ai-indol.vercel.app/",
+      githubUrl: "https://github.com/vansh-222/ExamAi"
     }
 
   ];
