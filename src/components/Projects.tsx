@@ -33,8 +33,8 @@ const Projects = () => {
     },
     {
       id: 3,
-      title: "ExamPrep AI",
-      description: "a web app that converts your uploaded PDF (notes, syllabus, book chapters) into a full, structured revision workspace.",
+      title: "ExamPrep AI – turn PDF syllabus into a complete exam prep toolkit",
+      description: "A web app that converts your uploaded PDF (notes, syllabus, book chapters) into a full, structured revision workspace.",
       image: "/Images/project-3.jpg",
       tech: [ "React", "Express.js", "Rag", "Multer", "MongoDB", "Tailwind CSS", ],
       liveUrl: "https://exam-ai-indol.vercel.app/",
